@@ -1,0 +1,18 @@
+# ---- ESXi endpoint ----
+        esxi_hostname = "192.168.1.10"
+        esxi_hostport = 443
+        esxi_hostssl  = true
+        esxi_username = "root"
+        esxi_password = "CHANGEME"
+
+        # ---- VM config ----
+        replicas        = 1
+        name_prefix     = "devvm-"
+        disk_store      = "datastore1"
+        numvcpus        = 1
+        memsize         = 1024
+        # Voorbeeld: pad/URL naar je OVA/OVF (afhankelijk van je omgeving)
+        ovf_file        = "/vmfs/volumes/datastore1/templates/ubuntu-22.04-server.ova"
+        virtual_network = "VM Network"
+        ssh_username    = "student"
+        public_key      = "ssh-ed25519 AAAA... jouw@key"
